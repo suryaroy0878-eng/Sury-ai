@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08152f">
+<title>Sury.ai — Your Personal AI Study Partner</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">S</span><span>Sury<span class="blue">.ai</span><small>Your Personal AI Study Partner</small></span></div>
+  <span class="pill">STUDENT SPACE</span>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">LEARN SMARTER • GROW FASTER</p>
+    <h1>আজ কী শিখবে?</h1>
+    <p>তোমার পড়াশোনার সঙ্গী — Class 5 থেকে Class 12 পর্যন্ত।</p>
+    <label for="classSelect">তোমার ক্লাস বেছে নাও</label>
+    <select id="classSelect">
+      <option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option>
+      <option>Class 9</option><option>Class 10</option><option>Class 11</option><option selected>Class 12</option>
+    </select>
+  </section>
+
+  <section class="grid">
+    <button class="tile" data-tab="assistant"><span>✦</span><b>Study Assistant</b><small>প্রশ্ন করো, বুঝে নাও</small></button>
+    <button class="tile" data-tab="notes"><span>▤</span><b>Smart Notes</b><small>বিষয়ভিত্তিক নোট</small></button>
+    <button class="tile" data-tab="quiz"><span>✓</span><b>Practice Quiz</b><small>নিজেকে যাচাই করো</small></button>
+    <button class="tile" data-tab="planner"><span>◷</span><b>Study Planner</b><small>পড়ার রুটিন বানাও</small></button>
+  </section>
+
+  <section class="panel" id="assistant">
+    <div class="section-head"><div><p class="eyebrow">ASK & LEARN</p><h2>Study Assistant</h2></div><span class="tag">DEMO</span></div>
+    <p class="muted">এটি এখন demo mode। AI উত্তর দেওয়ার সঙ্গে এখনও যুক্ত নয়।</p>
+    <label for="question">তোমার প্রশ্ন লিখো</label>
+    <textarea id="question" placeholder="যেমন: সালোকসংশ্লেষ কী?"></textarea>
+    <button class="primary" id="askBtn">প্রশ্ন জমা দাও</button>
+    <div class="answer" id="answer">তোমার প্রশ্নের demo response এখানে দেখা যাবে।</div>
+  </section>
+
+  <section class="panel hidden" id="notes">
+    <div class="section-head"><div><p class="eyebrow">REVISION ZONE</p><h2>Smart Notes</h2></div><span class="tag">DEMO</span></div>
+    <label for="subject">বিষয় বেছে নাও</label>
+    <select id="subject"><option>বাংলা</option><option>English</option><option>গণিত</option><option>পদার্থবিদ্যা</option><option>রসায়ন</option><option>জীববিদ্যা</option><option>ইতিহাস</option><option>ভূগোল</option></select>
+    <p class="answer">এখানে পরে chapter-wise notes ও নিজের নোট সংরক্ষণের সুবিধা যোগ হবে।</p>
+  </section>
+
+  <section class="panel hidden" id="quiz">
+    <div class="section-head"><div><p class="eyebrow">QUICK PRACTICE</p><h2>Practice Quiz</h2></div><span class="tag">DEMO</span></div>
+    <p>উদ্ভিদের খাদ্য তৈরির প্রক্রিয়াকে কী বলে?</p>
+    <div class="choices">
+      <button class="choice" data-correct="false">শ্বসন</button>
+      <button class="choice" data-correct="true">সালোকসংশ্লেষ</button>
+      <button class="choice" data-correct="false">বাষ্পমোচন</button>
+    </div>
+    <p class="answer" id="quizResult">একটি উত্তর বেছে নাও।</p>
+  </section>
+
+  <section class="panel hidden" id="planner">
+    <div class="section-head"><div><p class="eyebrow">STAY CONSISTENT</p><h2>Study Planner</h2></div><span class="tag">DEMO</span></div>
+    <label for="task">আজকের পড়ার লক্ষ্য</label>
+    <input id="task" placeholder="যেমন: Biology — Chapter 3">
+    <button class="primary" id="addTask">লক্ষ্য যোগ করো</button>
+    <ul id="taskList"></ul>
+  </section>
+  <p class="disclaimer">Sury.ai-এর এই সংস্করণটি একটি বিনামূল্যের প্রাথমিক demo। AI chat, account, cloud sync এবং publishing এখনও সেটআপ করা হয়নি।</p>
+</main>
+<nav class="bottom">
+  <button data-tab="assistant">✦<small>Assistant</small></button>
+  <button data-tab="notes">▤<small>Notes</small></button>
+  <button data-tab="quiz">✓<small>Quiz</small></button>
+  <button data-tab="planner">◷<small>Planner</small></button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
